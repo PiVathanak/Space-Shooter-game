@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "asteroids_interfaces__py",
+		"source" : "/home/vathanak/SP-Team5-Project/build/asteroids_interfaces/asteroids_interfaces__py"
+	}
+}

@@ -1,0 +1,4 @@
+[console_scripts]
+asteroids_node = asteroids_game.asteroids_node:main
+game = asteroids_game.game:main
+

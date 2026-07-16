@@ -1,0 +1,32 @@
+[0.477s] Invoking command in '/home/vathanak/SP-Team5-Project/src/asteroids_game': PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data
+[0.645s] running egg_info
+[0.646s] writing ../../build/asteroids_game/asteroids_game.egg-info/PKG-INFO
+[0.646s] writing dependency_links to ../../build/asteroids_game/asteroids_game.egg-info/dependency_links.txt
+[0.646s] writing entry points to ../../build/asteroids_game/asteroids_game.egg-info/entry_points.txt
+[0.646s] writing requirements to ../../build/asteroids_game/asteroids_game.egg-info/requires.txt
+[0.646s] writing top-level names to ../../build/asteroids_game/asteroids_game.egg-info/top_level.txt
+[0.650s] reading manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+[0.656s] writing manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+[0.656s] running build
+[0.656s] running build_py
+[0.656s] copying asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.656s] copying asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.656s] running install
+[0.657s] running install_lib
+[0.657s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.657s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.658s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/game.py to game.cpython-310.pyc
+[0.659s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/assets.py to assets.cpython-310.pyc
+[0.660s] running install_data
+[0.660s] copying scripts/game -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.660s] copying scripts/asteroids_node -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.673s] copying ../space-shooter-asset/soundEffect/alphix-game-over-417465.mp3 -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/soundEffect
+[0.673s] copying ../space-shooter-asset/soundEffect/freesound_community-goodresult-82807.mp3 -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/soundEffect
+[0.673s] running install_egg_info
+[0.674s] removing '/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game-0.1.0-py3.10.egg-info' (and everything under it)
+[0.675s] Copying ../../build/asteroids_game/asteroids_game.egg-info to /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game-0.1.0-py3.10.egg-info
+[0.675s] running install_scripts
+[0.689s] Installing asteroids_node script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+[0.689s] Installing game script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+[0.690s] writing list of installed files to '/home/vathanak/SP-Team5-Project/build/asteroids_game/install.log'
+[0.707s] Invoked command in '/home/vathanak/SP-Team5-Project/src/asteroids_game' returned '0': PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data

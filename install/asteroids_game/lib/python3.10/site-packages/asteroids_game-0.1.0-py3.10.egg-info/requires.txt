@@ -1,0 +1,5 @@
+launch
+launch_ros
+numpy
+pygame>=2.0
+setuptools

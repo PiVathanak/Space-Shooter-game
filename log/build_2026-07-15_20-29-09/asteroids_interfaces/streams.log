@@ -1,0 +1,253 @@
+[0.009s] Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vathanak/SP-Team5-Project/src/asteroids_interfaces -DCMAKE_INSTALL_PREFIX=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces
+[0.123s] -- The C compiler identification is GNU 11.4.0
+[0.226s] -- The CXX compiler identification is GNU 11.4.0
+[0.236s] -- Detecting C compiler ABI info
+[0.305s] -- Detecting C compiler ABI info - done
+[0.311s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.311s] -- Detecting C compile features
+[0.311s] -- Detecting C compile features - done
+[0.314s] -- Detecting CXX compiler ABI info
+[0.386s] -- Detecting CXX compiler ABI info - done
+[0.395s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.395s] -- Detecting CXX compile features
+[0.395s] -- Detecting CXX compile features - done
+[0.400s] -- Found ament_cmake: 1.3.13 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.545s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.645s] -- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.649s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.657s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.697s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.937s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.088s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.304s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.321s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.323s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.349s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.349s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.349s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.349s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.364s] -- Found PythonExtra: .so  
+[1.394s] -- Configuring done
+[1.414s] -- Generating done
+[1.421s] -- Build files have been written to: /home/vathanak/SP-Team5-Project/build/asteroids_interfaces
+[1.428s] Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vathanak/SP-Team5-Project/src/asteroids_interfaces -DCMAKE_INSTALL_PREFIX=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces
+[1.430s] Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vathanak/SP-Team5-Project/build/asteroids_interfaces -- -j12 -l12
+[1.470s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[1.475s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[1.490s] [  5%] Built target ament_cmake_python_copy_asteroids_interfaces
+[1.676s] running egg_info
+[1.677s] creating asteroids_interfaces.egg-info
+[1.677s] writing asteroids_interfaces.egg-info/PKG-INFO
+[1.677s] writing dependency_links to asteroids_interfaces.egg-info/dependency_links.txt
+[1.677s] writing top-level names to asteroids_interfaces.egg-info/top_level.txt
+[1.677s] writing manifest file 'asteroids_interfaces.egg-info/SOURCES.txt'
+[1.680s] reading manifest file 'asteroids_interfaces.egg-info/SOURCES.txt'
+[1.680s] writing manifest file 'asteroids_interfaces.egg-info/SOURCES.txt'
+[1.704s] [  5%] Built target asteroids_interfaces__cpp
+[1.712s] [  5%] Built target ament_cmake_python_build_asteroids_interfaces_egg
+[1.717s] [  7%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[1.718s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[1.720s] [ 12%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[1.833s] [ 17%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_generator_c.dir/rosidl_generator_c/asteroids_interfaces/msg/detail/ship_command__functions.c.o[0m
+[1.833s] [ 17%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_generator_c.dir/rosidl_generator_c/asteroids_interfaces/msg/detail/game_state__functions.c.o[0m
+[1.900s] [ 20%] [32m[1mLinking C shared library libasteroids_interfaces__rosidl_generator_c.so[0m
+[1.932s] [ 20%] Built target asteroids_interfaces__rosidl_generator_c
+[1.937s] [ 23%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asteroids_interfaces/msg/game_state__type_support.cpp.o[0m
+[1.938s] [ 25%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/asteroids_interfaces/msg/ship_command__type_support.cpp.o[0m
+[1.943s] [ 28%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.943s] [ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.943s] [ 33%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.968s] [ 38%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asteroids_interfaces/msg/detail/dds_fastrtps/ship_command__type_support.cpp.o[0m
+[1.968s] [ 38%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/asteroids_interfaces/msg/detail/dds_fastrtps/game_state__type_support.cpp.o[0m
+[2.075s] [ 41%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asteroids_interfaces/msg/detail/ship_command__type_support.cpp.o[0m
+[2.077s] [ 43%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/asteroids_interfaces/msg/detail/game_state__type_support.cpp.o[0m
+[2.266s] [ 46%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/asteroids_interfaces/msg/ship_command__type_support.cpp.o[0m
+[2.274s] [ 48%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/asteroids_interfaces/msg/game_state__type_support.cpp.o[0m
+[2.282s] [ 51%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asteroids_interfaces/msg/detail/ship_command__type_support.c.o[0m
+[2.297s] [ 53%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/asteroids_interfaces/msg/detail/game_state__type_support.c.o[0m
+[2.315s] [ 56%] [32m[1mLinking CXX shared library libasteroids_interfaces__rosidl_typesupport_c.so[0m
+[2.322s] [ 58%] [32m[1mLinking CXX shared library libasteroids_interfaces__rosidl_typesupport_cpp.so[0m
+[2.338s] [ 61%] [32m[1mLinking C shared library libasteroids_interfaces__rosidl_typesupport_introspection_c.so[0m
+[2.361s] [ 64%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asteroids_interfaces/msg/detail/game_state__type_support_c.cpp.o[0m
+[2.363s] [ 66%] [32mBuilding CXX object CMakeFiles/asteroids_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/asteroids_interfaces/msg/detail/ship_command__type_support_c.cpp.o[0m
+[2.377s] [ 66%] Built target asteroids_interfaces__rosidl_typesupport_c
+[2.377s] [ 66%] Built target asteroids_interfaces__rosidl_typesupport_cpp
+[2.377s] [ 66%] Built target asteroids_interfaces__rosidl_typesupport_introspection_c
+[2.491s] [ 69%] [32m[1mLinking CXX shared library libasteroids_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[2.492s] [ 71%] [32m[1mLinking CXX shared library libasteroids_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[2.541s] [ 71%] Built target asteroids_interfaces__rosidl_typesupport_introspection_cpp
+[2.558s] [ 71%] Built target asteroids_interfaces__rosidl_typesupport_fastrtps_cpp
+[2.669s] [ 74%] [32m[1mLinking CXX shared library libasteroids_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.732s] [ 74%] Built target asteroids_interfaces__rosidl_typesupport_fastrtps_c
+[2.753s] [ 74%] Built target asteroids_interfaces
+[2.775s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[3.045s] [ 76%] Built target asteroids_interfaces__py
+[3.068s] [ 79%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_generator_py.dir/rosidl_generator_py/asteroids_interfaces/msg/_ship_command_s.c.o[0m
+[3.068s] [ 82%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_generator_py.dir/rosidl_generator_py/asteroids_interfaces/msg/_game_state_s.c.o[0m
+[3.171s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/asteroids_interfaces/libasteroids_interfaces__rosidl_generator_py.so[0m
+[3.210s] [ 84%] Built target asteroids_interfaces__rosidl_generator_py
+[3.228s] [ 87%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[3.230s] [ 89%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[3.235s] [ 92%] [32mBuilding C object CMakeFiles/asteroids_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[3.301s] [ 94%] [32m[1mLinking C shared library rosidl_generator_py/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.303s] [ 97%] [32m[1mLinking C shared library rosidl_generator_py/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.311s] [100%] [32m[1mLinking C shared library rosidl_generator_py/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so[0m
+[3.337s] [100%] Built target asteroids_interfaces__rosidl_typesupport_introspection_c__pyext
+[3.338s] [100%] Built target asteroids_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[3.347s] [100%] Built target asteroids_interfaces__rosidl_typesupport_c__pyext
+[3.361s] Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vathanak/SP-Team5-Project/build/asteroids_interfaces -- -j12 -l12
+[3.371s] Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vathanak/SP-Team5-Project/build/asteroids_interfaces
+[3.377s] -- Install configuration: ""
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/ament_index/resource_index/rosidl_interfaces/asteroids_interfaces
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/game_state.h
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__struct.h
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__functions.h
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__struct.h
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__type_support.h
+[3.377s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__functions.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__type_support.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__functions.c
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__functions.c
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/rosidl_generator_c__visibility_control.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/ship_command.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/library_path.sh
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/library_path.dsv
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_generator_c.so
+[3.378s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_generator_c.so" to ""
+[3.378s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.378s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.378s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__rosidl_typesupport_fastrtps_c.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__rosidl_typesupport_fastrtps_c.h
+[3.378s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_fastrtps_c.so
+[3.379s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[3.379s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.379s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[3.379s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__rosidl_typesupport_introspection_c.h
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__type_support.c
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__rosidl_typesupport_introspection_c.h
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__type_support.c
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_introspection_c.so
+[3.379s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[3.379s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_c.so
+[3.380s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_c.so" to ""
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__traits.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__type_support.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__type_support.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__struct.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__struct.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__builder.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__builder.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__traits.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/game_state.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/ship_command.hpp
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.380s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__rosidl_typesupport_fastrtps_cpp.hpp
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/dds_fastrtps
+[3.380s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__rosidl_typesupport_fastrtps_cpp.hpp
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[3.381s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[3.381s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces
+[3.381s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg
+[3.381s] -- Up-to-date: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__rosidl_typesupport_introspection_cpp.hpp
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__type_support.cpp
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/ship_command__type_support.cpp
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/include/asteroids_interfaces/asteroids_interfaces/msg/detail/game_state__rosidl_typesupport_introspection_cpp.hpp
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_introspection_cpp.so
+[3.381s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_cpp.so
+[3.381s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_typesupport_cpp.so" to ""
+[3.381s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/pythonpath.sh
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/pythonpath.dsv
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces-1.0.0-py3.10.egg-info
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces-1.0.0-py3.10.egg-info/top_level.txt
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces-1.0.0-py3.10.egg-info/SOURCES.txt
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces-1.0.0-py3.10.egg-info/dependency_links.txt
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces-1.0.0-py3.10.egg-info/PKG-INFO
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_c.c
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/libasteroids_interfaces__rosidl_generator_py.so
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/_asteroids_interfaces_s.ep.rosidl_typesupport_introspection_c.c
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/__init__.py
+[3.382s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg
+[3.383s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_ship_command.py
+[3.383s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_ship_command_s.c
+[3.383s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/__init__.py
+[3.383s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_game_state_s.c
+[3.383s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_game_state.py
+[3.418s] Listing '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces'...
+[3.418s] Compiling '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/__init__.py'...
+[3.419s] Listing '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg'...
+[3.419s] Compiling '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/__init__.py'...
+[3.419s] Compiling '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_game_state.py'...
+[3.419s] Compiling '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/msg/_ship_command.py'...
+[3.422s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[3.422s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.422s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[3.423s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.423s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[3.423s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages/asteroids_interfaces/asteroids_interfaces_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[3.423s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_generator_py.so
+[3.423s] -- Set runtime path of "/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/libasteroids_interfaces__rosidl_generator_py.so" to ""
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/msg/ShipCommand.idl
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/msg/GameState.idl
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/msg/ShipCommand.msg
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/msg/GameState.msg
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/ament_index/resource_index/package_run_dependencies/asteroids_interfaces
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/ament_index/resource_index/parent_prefix_path/asteroids_interfaces
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/ament_prefix_path.sh
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/ament_prefix_path.dsv
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/path.sh
+[3.424s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/environment/path.dsv
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/local_setup.bash
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/local_setup.sh
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/local_setup.zsh
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/local_setup.dsv
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.dsv
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/ament_index/resource_index/packages/asteroids_interfaces
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_generator_cExport.cmake
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_generator_cExport-noconfig.cmake
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_typesupport_fastrtps_cExport.cmake
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[3.425s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_cExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_generator_cppExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_typesupport_fastrtps_cppExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_cppExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_generator_pyExport.cmake
+[3.426s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/export_asteroids_interfaces__rosidl_generator_pyExport-noconfig.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/rosidl_cmake-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfacesConfig.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/cmake/asteroids_interfacesConfig-version.cmake
+[3.427s] -- Installing: /home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.xml
+[3.429s] Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vathanak/SP-Team5-Project/build/asteroids_interfaces

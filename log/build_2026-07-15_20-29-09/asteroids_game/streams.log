@@ -1,0 +1,647 @@
+[0.598s] Invoking command in '/home/vathanak/SP-Team5-Project/src/asteroids_game': AMENT_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces LD_LIBRARY_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data
+[0.775s] running egg_info
+[0.775s] creating ../../build/asteroids_game/asteroids_game.egg-info
+[0.775s] writing ../../build/asteroids_game/asteroids_game.egg-info/PKG-INFO
+[0.775s] writing dependency_links to ../../build/asteroids_game/asteroids_game.egg-info/dependency_links.txt
+[0.775s] writing entry points to ../../build/asteroids_game/asteroids_game.egg-info/entry_points.txt
+[0.775s] writing requirements to ../../build/asteroids_game/asteroids_game.egg-info/requires.txt
+[0.775s] writing top-level names to ../../build/asteroids_game/asteroids_game.egg-info/top_level.txt
+[0.776s] writing manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+[0.779s] reading manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+[0.782s] writing manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+[0.782s] running build
+[0.782s] running build_py
+[0.782s] creating /home/vathanak/SP-Team5-Project/build/asteroids_game/build
+[0.783s] creating /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib
+[0.783s] creating /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.783s] copying asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.783s] copying asteroids_game/settings.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.783s] copying asteroids_game/ui.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.783s] copying asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.784s] copying asteroids_game/__init__.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.784s] copying asteroids_game/asteroids_node.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.784s] copying asteroids_game/entities.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+[0.785s] running install
+[0.785s] running install_lib
+[0.785s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.785s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/settings.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/ui.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/__init__.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/asteroids_node.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/entities.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+[0.786s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/game.py to game.cpython-310.pyc
+[0.788s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/settings.py to settings.cpython-310.pyc
+[0.788s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/ui.py to ui.cpython-310.pyc
+[0.788s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/assets.py to assets.cpython-310.pyc
+[0.789s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/__init__.py to __init__.cpython-310.pyc
+[0.789s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/asteroids_node.py to asteroids_node.cpython-310.pyc
+[0.789s] byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/entities.py to entities.cpython-310.pyc
+[0.791s] running install_data
+[0.791s] copying package.xml -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game
+[0.791s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.791s] copying resource/asteroids_game -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.791s] copying scripts/game -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.791s] copying scripts/asteroids_node -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+[0.791s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/launch
+[0.791s] copying launch/asteroids_game.launch.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/launch
+[0.792s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset
+[0.792s] copying ../space-shooter-asset/License.txt -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset
+[0.792s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG
+[0.792s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites
+[0.792s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.792s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.792s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.792s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.793s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.793s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.793s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.793s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.794s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.795s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.795s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.795s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.795s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.795s] copying ../space-shooter-asset/PNG/Sprites/Astronauts/spaceAstronauts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Astronauts
+[0.796s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.796s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.797s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.798s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Building/spaceBuilding_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Building
+[0.799s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.799s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.800s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.801s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Effects/spaceEffects_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Effects
+[0.802s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Meteors
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Meteors/spaceMeteors_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Meteors
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Meteors/spaceMeteors_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Meteors
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Meteors/spaceMeteors_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Meteors
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Meteors/spaceMeteors_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Meteors
+[0.802s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.802s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.803s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.804s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.805s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.806s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.807s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.807s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.807s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.807s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_032.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.807s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_033.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_034.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_035.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_036.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_037.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_038.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_039.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Missiles/spaceMissiles_040.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Missiles
+[0.808s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.808s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.809s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.810s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.811s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.811s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.811s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.811s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.812s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_032.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_033.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_034.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.813s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_035.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.814s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_036.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.814s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_037.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.814s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_038.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.814s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_039.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.814s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_040.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.815s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_041.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.815s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_042.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.815s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_043.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.815s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_044.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_045.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_046.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_047.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_048.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_049.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_050.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.816s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_051.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_052.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_053.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_054.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_055.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_056.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_057.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.817s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_058.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_059.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_060.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_061.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_062.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_063.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_064.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.818s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_065.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_066.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_067.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_068.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_069.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_070.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.819s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_071.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.820s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_072.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.820s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_073.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.820s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_074.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.820s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_075.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.820s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_076.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_077.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_078.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_079.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_080.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_081.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_082.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.821s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_083.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_084.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_085.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_086.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_087.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_088.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_089.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.822s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_090.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_091.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_092.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_093.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_094.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_095.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.823s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_096.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.824s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_097.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.824s] copying ../space-shooter-asset/PNG/Sprites/Parts/spaceParts_098.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Parts
+[0.824s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.824s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.824s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.825s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.826s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.827s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.828s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.828s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.828s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.828s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.828s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.829s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.829s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.829s] copying ../space-shooter-asset/PNG/Sprites/Rocket parts/spaceRocketParts_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rocket parts
+[0.829s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rockets
+[0.829s] copying ../space-shooter-asset/PNG/Sprites/Rockets/spaceRockets_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rockets
+[0.829s] copying ../space-shooter-asset/PNG/Sprites/Rockets/spaceRockets_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rockets
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Rockets/spaceRockets_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rockets
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Rockets/spaceRockets_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Rockets
+[0.830s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.830s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.831s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.831s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.832s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.832s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.832s] copying ../space-shooter-asset/PNG/Sprites/Ships/spaceShips_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Ships
+[0.833s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.833s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.834s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.835s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.836s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.836s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.836s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.836s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.836s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.837s] copying ../space-shooter-asset/PNG/Sprites/Station/spaceStation_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites/Station
+[0.838s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2
+[0.838s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.838s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.839s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.840s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.840s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.840s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.840s] copying ../space-shooter-asset/PNG/Sprites X2/Astronauts/spaceAstronauts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Astronauts
+[0.840s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.840s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.841s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.841s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.841s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.841s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.841s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.842s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.843s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Building/spaceBuilding_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Building
+[0.844s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.844s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.845s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.845s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.845s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.846s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.846s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.846s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.846s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.847s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.848s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.848s] copying ../space-shooter-asset/PNG/Sprites X2/Effects/spaceEffects_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Effects
+[0.848s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Meteors
+[0.848s] copying ../space-shooter-asset/PNG/Sprites X2/Meteors/spaceMeteors_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Meteors
+[0.848s] copying ../space-shooter-asset/PNG/Sprites X2/Meteors/spaceMeteors_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Meteors
+[0.848s] copying ../space-shooter-asset/PNG/Sprites X2/Meteors/spaceMeteors_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Meteors
+[0.849s] copying ../space-shooter-asset/PNG/Sprites X2/Meteors/spaceMeteors_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Meteors
+[0.849s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.849s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.849s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.849s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.850s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.851s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.852s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.853s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_032.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_033.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_034.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_035.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_036.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.854s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_037.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_038.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_039.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Missiles/spaceMissiles_040.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Missiles
+[0.855s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.855s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.856s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.857s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.858s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.858s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.858s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.858s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.858s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.859s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_032.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_033.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_034.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_035.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_036.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_037.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_038.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.860s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_039.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_040.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_041.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_042.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_043.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_044.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_045.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_046.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.861s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_047.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.862s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_048.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.862s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_049.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.862s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_050.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.862s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_051.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_052.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_053.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_054.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_055.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_056.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.863s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_057.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_058.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_059.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_060.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_061.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_062.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_063.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.864s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_064.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_065.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_066.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_067.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_068.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_069.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_070.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.865s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_071.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_072.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_073.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_074.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_075.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_076.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.866s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_077.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_078.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_079.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_080.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_081.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_082.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_083.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.867s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_084.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_085.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_086.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_087.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_088.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_089.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.868s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_090.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_091.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_092.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_093.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_094.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_095.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_096.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_097.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.869s] copying ../space-shooter-asset/PNG/Sprites X2/Parts/spaceParts_098.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Parts
+[0.870s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.870s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.871s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.871s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.871s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.871s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.871s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.872s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.873s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.874s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.874s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.874s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.874s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.874s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.875s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.875s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.875s] copying ../space-shooter-asset/PNG/Sprites X2/Rocket parts/spaceRocketParts_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rocket parts
+[0.875s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rockets
+[0.875s] copying ../space-shooter-asset/PNG/Sprites X2/Rockets/spaceRockets_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rockets
+[0.875s] copying ../space-shooter-asset/PNG/Sprites X2/Rockets/spaceRockets_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rockets
+[0.876s] copying ../space-shooter-asset/PNG/Sprites X2/Rockets/spaceRockets_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rockets
+[0.876s] copying ../space-shooter-asset/PNG/Sprites X2/Rockets/spaceRockets_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Rockets
+[0.876s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.876s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.876s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.877s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.877s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.877s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.877s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.877s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.878s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.878s] copying ../space-shooter-asset/PNG/Sprites X2/Ships/spaceShips_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Ships
+[0.878s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.878s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_001.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.878s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_002.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.878s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_003.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_004.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_005.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_006.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_007.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_008.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_009.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.879s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_010.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_011.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_012.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_013.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_014.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_015.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.880s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_016.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_017.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_018.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_019.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_020.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_021.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.881s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_022.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_023.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_024.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_025.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_026.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_027.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_028.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.882s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_029.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.883s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_030.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.883s] copying ../space-shooter-asset/PNG/Sprites X2/Station/spaceStation_031.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/PNG/Sprites X2/Station
+[0.883s] copying ../space-shooter-asset/Preview.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset
+[0.884s] copying ../space-shooter-asset/Preview_KenneyNL.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset
+[0.885s] copying ../space-shooter-asset/Sample.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset
+[0.887s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Spritesheet
+[0.887s] copying ../space-shooter-asset/Spritesheet/spaceShooter2_spritesheet.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Spritesheet
+[0.888s] copying ../space-shooter-asset/Spritesheet/spaceShooter2_spritesheet.xml -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Spritesheet
+[0.888s] copying ../space-shooter-asset/Spritesheet/spaceShooter2_spritesheet_2X.png -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Spritesheet
+[0.891s] copying ../space-shooter-asset/Spritesheet/spaceShooter2_spritesheet_2X.xml -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Spritesheet
+[0.891s] creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Vector
+[0.891s] copying ../space-shooter-asset/Vector/spaceShooter2_vector.svg -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Vector
+[0.893s] copying ../space-shooter-asset/Vector/spaceShooter2_vector.swf -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/Vector
+[0.894s] running install_egg_info
+[0.896s] Copying ../../build/asteroids_game/asteroids_game.egg-info to /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game-0.1.0-py3.10.egg-info
+[0.896s] running install_scripts
+[0.913s] Installing asteroids_node script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+[0.913s] Installing game script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+[0.914s] writing list of installed files to '/home/vathanak/SP-Team5-Project/build/asteroids_game/install.log'
+[0.932s] Invoked command in '/home/vathanak/SP-Team5-Project/src/asteroids_game' returned '0': AMENT_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces LD_LIBRARY_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data

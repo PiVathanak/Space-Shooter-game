@@ -1,0 +1,9 @@
+setup.py
+asteroids_interfaces/__init__.py
+asteroids_interfaces.egg-info/PKG-INFO
+asteroids_interfaces.egg-info/SOURCES.txt
+asteroids_interfaces.egg-info/dependency_links.txt
+asteroids_interfaces.egg-info/top_level.txt
+asteroids_interfaces/msg/__init__.py
+asteroids_interfaces/msg/_game_state.py
+asteroids_interfaces/msg/_ship_command.py

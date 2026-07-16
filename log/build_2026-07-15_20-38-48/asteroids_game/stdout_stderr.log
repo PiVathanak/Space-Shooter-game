@@ -1,0 +1,30 @@
+running egg_info
+writing ../../build/asteroids_game/asteroids_game.egg-info/PKG-INFO
+writing dependency_links to ../../build/asteroids_game/asteroids_game.egg-info/dependency_links.txt
+writing entry points to ../../build/asteroids_game/asteroids_game.egg-info/entry_points.txt
+writing requirements to ../../build/asteroids_game/asteroids_game.egg-info/requires.txt
+writing top-level names to ../../build/asteroids_game/asteroids_game.egg-info/top_level.txt
+reading manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+writing manifest file '../../build/asteroids_game/asteroids_game.egg-info/SOURCES.txt'
+running build
+running build_py
+copying asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+copying asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game
+running install
+running install_lib
+copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/game.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+copying /home/vathanak/SP-Team5-Project/build/asteroids_game/build/lib/asteroids_game/assets.py -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game
+byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/game.py to game.cpython-310.pyc
+byte-compiling /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game/assets.py to assets.cpython-310.pyc
+running install_data
+copying scripts/game -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+copying scripts/asteroids_node -> /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/asteroids_game
+creating /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/soundEffect
+copying ../space-shooter-asset/soundEffect/lucadialessandro-shooting-sound-fx-159024.mp3 -> /home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/space-shooter-asset/soundEffect
+running install_egg_info
+removing '/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game-0.1.0-py3.10.egg-info' (and everything under it)
+Copying ../../build/asteroids_game/asteroids_game.egg-info to /home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages/asteroids_game-0.1.0-py3.10.egg-info
+running install_scripts
+Installing asteroids_node script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+Installing game script to /home/vathanak/SP-Team5-Project/install/asteroids_game/bin
+writing list of installed files to '/home/vathanak/SP-Team5-Project/build/asteroids_game/install.log'

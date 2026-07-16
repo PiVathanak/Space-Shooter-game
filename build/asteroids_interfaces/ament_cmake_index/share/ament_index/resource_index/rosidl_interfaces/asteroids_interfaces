@@ -1,0 +1,4 @@
+msg/GameState.idl
+msg/GameState.msg
+msg/ShipCommand.idl
+msg/ShipCommand.msg

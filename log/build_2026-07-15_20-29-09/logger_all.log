@@ -1,0 +1,573 @@
+[0.215s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.215s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=12, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x72ca10b66860>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x72ca10c57820>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x72ca10c57820>>, mixin_verb=('build',))
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.390s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.390s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/vathanak/SP-Team5-Project'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.390s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.401s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extensions ['ignore', 'ignore_ament_install']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extension 'ignore'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extension 'ignore_ament_install'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extensions ['colcon_pkg']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extension 'colcon_pkg'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extensions ['colcon_meta']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extension 'colcon_meta'
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extensions ['ros']
+[0.402s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_game) by extension 'ros'
+[0.405s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asteroids_game' with type 'ros.ament_python' and name 'asteroids_game'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extension 'ignore'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extension 'ignore_ament_install'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extensions ['colcon_pkg']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extension 'colcon_pkg'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extensions ['colcon_meta']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extension 'colcon_meta'
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extensions ['ros']
+[0.405s] Level 1:colcon.colcon_core.package_identification:_identify(src/asteroids_interfaces) by extension 'ros'
+[0.406s] DEBUG:colcon.colcon_core.package_identification:Package 'src/asteroids_interfaces' with type 'ros.ament_cmake' and name 'asteroids_interfaces'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['colcon_pkg']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'colcon_pkg'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['colcon_meta']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'colcon_meta'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['ros']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'ros'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['cmake', 'python']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'cmake'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'python'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extensions ['python_setup_py']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset) by extension 'python_setup_py'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['colcon_pkg']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'colcon_pkg'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['colcon_meta']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'colcon_meta'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['ros']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'ros'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['cmake', 'python']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'cmake'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'python'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extensions ['python_setup_py']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG) by extension 'python_setup_py'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['ignore', 'ignore_ament_install']
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'ignore'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'ignore_ament_install'
+[0.406s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['colcon_pkg']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'colcon_pkg'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['colcon_meta']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'colcon_meta'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['ros']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'ros'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['cmake', 'python']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'cmake'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'python'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extensions ['python_setup_py']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites) by extension 'python_setup_py'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['ignore', 'ignore_ament_install']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'ignore'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'ignore_ament_install'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['colcon_pkg']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'colcon_pkg'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['colcon_meta']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'colcon_meta'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['ros']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'ros'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['cmake', 'python']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'cmake'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'python'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extensions ['python_setup_py']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Astronauts) by extension 'python_setup_py'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['ignore', 'ignore_ament_install']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'ignore'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'ignore_ament_install'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['colcon_pkg']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'colcon_pkg'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['colcon_meta']
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'colcon_meta'
+[0.407s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['ros']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'ros'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['cmake', 'python']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'cmake'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'python'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extensions ['python_setup_py']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Building) by extension 'python_setup_py'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'ignore_ament_install'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['colcon_pkg']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'colcon_pkg'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['colcon_meta']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'colcon_meta'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['ros']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'ros'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['cmake', 'python']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'cmake'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'python'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extensions ['python_setup_py']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Effects) by extension 'python_setup_py'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'ignore_ament_install'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['colcon_pkg']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'colcon_pkg'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['colcon_meta']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'colcon_meta'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['ros']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'ros'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['cmake', 'python']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'cmake'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'python'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extensions ['python_setup_py']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Meteors) by extension 'python_setup_py'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['ignore', 'ignore_ament_install']
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'ignore'
+[0.408s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['colcon_pkg']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'colcon_pkg'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['colcon_meta']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'colcon_meta'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['ros']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'ros'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['cmake', 'python']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'cmake'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'python'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extensions ['python_setup_py']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Missiles) by extension 'python_setup_py'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['colcon_pkg']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'colcon_pkg'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['colcon_meta']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'colcon_meta'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['ros']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'ros'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['cmake', 'python']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'cmake'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'python'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extensions ['python_setup_py']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Parts) by extension 'python_setup_py'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['ignore', 'ignore_ament_install']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'ignore'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'ignore_ament_install'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['colcon_pkg']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'colcon_pkg'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['colcon_meta']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'colcon_meta'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['ros']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'ros'
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['cmake', 'python']
+[0.409s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'cmake'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'python'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extensions ['python_setup_py']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rocket parts) by extension 'python_setup_py'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'ros'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['cmake', 'python']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'cmake'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'python'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extensions ['python_setup_py']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Rockets) by extension 'python_setup_py'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'colcon_meta'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['ros']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'ros'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['cmake', 'python']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'cmake'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'python'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extensions ['python_setup_py']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Ships) by extension 'python_setup_py'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['ignore', 'ignore_ament_install']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'ignore'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'ignore_ament_install'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['colcon_pkg']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'colcon_pkg'
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['colcon_meta']
+[0.410s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'colcon_meta'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'ros'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['cmake', 'python']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'cmake'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'python'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extensions ['python_setup_py']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites/Station) by extension 'python_setup_py'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'ignore_ament_install'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['colcon_pkg']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'colcon_pkg'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['colcon_meta']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'colcon_meta'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'ros'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['cmake', 'python']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'cmake'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'python'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extensions ['python_setup_py']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2) by extension 'python_setup_py'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'ignore'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'ignore_ament_install'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['colcon_pkg']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'colcon_pkg'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['colcon_meta']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'colcon_meta'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['ros']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'ros'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['cmake', 'python']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'cmake'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'python'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extensions ['python_setup_py']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Astronauts) by extension 'python_setup_py'
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['ignore', 'ignore_ament_install']
+[0.411s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'colcon_pkg'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['colcon_meta']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'ros'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['cmake', 'python']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'cmake'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'python'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extensions ['python_setup_py']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Building) by extension 'python_setup_py'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'colcon_pkg'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['colcon_meta']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'ros'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['cmake', 'python']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'cmake'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'python'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extensions ['python_setup_py']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Effects) by extension 'python_setup_py'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['ignore', 'ignore_ament_install']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'ignore'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'ignore_ament_install'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['colcon_pkg']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'colcon_pkg'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['colcon_meta']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'colcon_meta'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['ros']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'ros'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['cmake', 'python']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'cmake'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'python'
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extensions ['python_setup_py']
+[0.412s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Meteors) by extension 'python_setup_py'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'colcon_pkg'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['colcon_meta']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'colcon_meta'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['ros']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'ros'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['cmake', 'python']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'cmake'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'python'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extensions ['python_setup_py']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Missiles) by extension 'python_setup_py'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'colcon_pkg'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['colcon_meta']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'colcon_meta'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['ros']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'ros'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['cmake', 'python']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'cmake'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'python'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extensions ['python_setup_py']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Parts) by extension 'python_setup_py'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['ignore', 'ignore_ament_install']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'ignore'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'ignore_ament_install'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['colcon_pkg']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'colcon_pkg'
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['colcon_meta']
+[0.413s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'colcon_meta'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['ros']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'ros'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['cmake', 'python']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'cmake'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'python'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extensions ['python_setup_py']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rocket parts) by extension 'python_setup_py'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['ignore', 'ignore_ament_install']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'ignore_ament_install'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['colcon_pkg']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'colcon_pkg'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['colcon_meta']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'colcon_meta'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['ros']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'ros'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['cmake', 'python']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'cmake'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'python'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extensions ['python_setup_py']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Rockets) by extension 'python_setup_py'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['ignore', 'ignore_ament_install']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'ignore'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'ignore_ament_install'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['colcon_pkg']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'colcon_pkg'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['colcon_meta']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'colcon_meta'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['ros']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'ros'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['cmake', 'python']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'cmake'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'python'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extensions ['python_setup_py']
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Ships) by extension 'python_setup_py'
+[0.414s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['ignore', 'ignore_ament_install']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'ignore'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'ignore_ament_install'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['colcon_pkg']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'colcon_pkg'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['colcon_meta']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'colcon_meta'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['ros']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'cmake'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'python'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extensions ['python_setup_py']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/PNG/Sprites X2/Station) by extension 'python_setup_py'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['ignore', 'ignore_ament_install']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'ignore'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'ignore_ament_install'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['colcon_pkg']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'colcon_pkg'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['colcon_meta']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'colcon_meta'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['ros']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'cmake'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'python'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extensions ['python_setup_py']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Spritesheet) by extension 'python_setup_py'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['ignore', 'ignore_ament_install']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'ignore'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'ignore_ament_install'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['colcon_pkg']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'colcon_pkg'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['colcon_meta']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'colcon_meta'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['ros']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'ros'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['cmake', 'python']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'cmake'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'python'
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extensions ['python_setup_py']
+[0.415s] Level 1:colcon.colcon_core.package_identification:_identify(src/space-shooter-asset/Vector) by extension 'python_setup_py'
+[0.415s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.416s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.446s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.449s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 329 installed packages in /opt/ros/humble
+[0.450s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.476s] DEBUG:colcon.colcon_core.verb:Building package 'asteroids_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces', 'merge_install': False, 'path': '/home/vathanak/SP-Team5-Project/src/asteroids_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_target' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_clean_cache' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_clean_first' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'cmake_force_configure' from command line to 'False'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'ament_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'catkin_cmake_args' from command line to 'None'
+[0.476s] Level 5:colcon.colcon_core.verb:set package 'asteroids_game' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.476s] DEBUG:colcon.colcon_core.verb:Building package 'asteroids_game' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/vathanak/SP-Team5-Project/build/asteroids_game', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/vathanak/SP-Team5-Project/install/asteroids_game', 'merge_install': False, 'path': '/home/vathanak/SP-Team5-Project/src/asteroids_game', 'symlink_install': False, 'test_result_base': None}
+[0.476s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.477s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.477s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/vathanak/SP-Team5-Project/src/asteroids_interfaces' with build type 'ament_cmake'
+[0.478s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/vathanak/SP-Team5-Project/src/asteroids_interfaces'
+[0.481s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.481s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.481s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.488s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vathanak/SP-Team5-Project/src/asteroids_interfaces -DCMAKE_INSTALL_PREFIX=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces
+[1.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/vathanak/SP-Team5-Project/src/asteroids_interfaces -DCMAKE_INSTALL_PREFIX=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces
+[1.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vathanak/SP-Team5-Project/build/asteroids_interfaces -- -j12 -l12
+[3.839s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/vathanak/SP-Team5-Project/build/asteroids_interfaces -- -j12 -l12
+[3.849s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vathanak/SP-Team5-Project/build/asteroids_interfaces
+[3.906s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asteroids_interfaces)
+[3.907s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vathanak/SP-Team5-Project/build/asteroids_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/vathanak/SP-Team5-Project/build/asteroids_interfaces
+[3.912s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces' for CMake module files
+[3.913s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces' for CMake config files
+[3.913s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_interfaces', 'cmake_prefix_path')
+[3.914s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.ps1'
+[3.915s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.dsv'
+[3.915s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.sh'
+[3.916s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib'
+[3.917s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_interfaces', 'ld_library_path_lib')
+[3.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.ps1'
+[3.917s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.dsv'
+[3.918s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.sh'
+[3.918s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/bin'
+[3.918s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/pkgconfig/asteroids_interfaces.pc'
+[3.919s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/python3.10/site-packages'
+[3.919s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/bin'
+[3.919s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.ps1'
+[3.920s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.dsv'
+[3.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.sh'
+[3.921s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.bash'
+[3.922s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.zsh'
+[3.923s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/colcon-core/packages/asteroids_interfaces)
+[3.923s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asteroids_interfaces)
+[3.923s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces' for CMake module files
+[3.924s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces' for CMake config files
+[3.924s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_interfaces', 'cmake_prefix_path')
+[3.924s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.ps1'
+[3.924s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.dsv'
+[3.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/cmake_prefix_path.sh'
+[3.925s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib'
+[3.925s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_interfaces', 'ld_library_path_lib')
+[3.925s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.ps1'
+[3.925s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.dsv'
+[3.926s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/hook/ld_library_path_lib.sh'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/bin'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/pkgconfig/asteroids_interfaces.pc'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib/python3.10/site-packages'
+[3.926s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/bin'
+[3.927s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.ps1'
+[3.927s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.dsv'
+[3.927s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.sh'
+[3.927s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.bash'
+[3.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/asteroids_interfaces/package.zsh'
+[3.928s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/share/colcon-core/packages/asteroids_interfaces)
+[3.928s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/vathanak/SP-Team5-Project/src/asteroids_game' with build type 'ament_python'
+[3.928s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_game', 'ament_prefix_path')
+[3.928s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/ament_prefix_path.ps1'
+[3.929s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/ament_prefix_path.dsv'
+[3.929s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/ament_prefix_path.sh'
+[3.929s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.930s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.139s] WARNING:colcon.colcon_ros.task.ament_python.build:Package 'asteroids_game' doesn't explicitly install a marker in the package index (colcon-ros currently does it implicitly but that fallback will be removed in the future)
+[4.139s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/vathanak/SP-Team5-Project/src/asteroids_game'
+[4.139s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.139s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.528s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/vathanak/SP-Team5-Project/src/asteroids_game': AMENT_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces LD_LIBRARY_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data
+[4.861s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game' for CMake module files
+[4.862s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/vathanak/SP-Team5-Project/src/asteroids_game' returned '0': AMENT_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces LD_LIBRARY_PATH=/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/vathanak/SP-Team5-Project/build/asteroids_game/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages:/home/vathanak/SP-Team5-Project/install/asteroids_interfaces/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/asteroids_game build --build-base /home/vathanak/SP-Team5-Project/build/asteroids_game/build install --record /home/vathanak/SP-Team5-Project/build/asteroids_game/install.log --single-version-externally-managed install_data
+[4.862s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game' for CMake config files
+[4.864s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game/lib'
+[4.864s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game/bin'
+[4.864s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_game', 'path')
+[4.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/path.ps1'
+[4.865s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/path.dsv'
+[4.865s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/path.sh'
+[4.866s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/pkgconfig/asteroids_game.pc'
+[4.866s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game/lib/python3.10/site-packages'
+[4.866s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_game', 'pythonpath')
+[4.866s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonpath.ps1'
+[4.867s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonpath.dsv'
+[4.867s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonpath.sh'
+[4.868s] Level 1:colcon.colcon_core.environment:checking '/home/vathanak/SP-Team5-Project/install/asteroids_game/bin'
+[4.868s] Level 1:colcon.colcon_core.shell:create_environment_hook('asteroids_game', 'pythonscriptspath')
+[4.868s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonscriptspath.ps1'
+[4.869s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonscriptspath.dsv'
+[4.869s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/hook/pythonscriptspath.sh'
+[4.869s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(asteroids_game)
+[4.870s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/package.ps1'
+[4.871s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/package.dsv'
+[4.871s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/package.sh'
+[4.872s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/package.bash'
+[4.872s] INFO:colcon.colcon_core.shell:Creating package script '/home/vathanak/SP-Team5-Project/install/asteroids_game/share/asteroids_game/package.zsh'
+[4.872s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/vathanak/SP-Team5-Project/install/asteroids_game/share/colcon-core/packages/asteroids_game)
+[4.873s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[4.873s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[4.873s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[4.873s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[4.879s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[4.879s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[4.879s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[4.888s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[4.888s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vathanak/SP-Team5-Project/install/local_setup.ps1'
+[4.890s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vathanak/SP-Team5-Project/install/_local_setup_util_ps1.py'
+[4.892s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vathanak/SP-Team5-Project/install/setup.ps1'
+[4.893s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vathanak/SP-Team5-Project/install/local_setup.sh'
+[4.894s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/vathanak/SP-Team5-Project/install/_local_setup_util_sh.py'
+[4.895s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vathanak/SP-Team5-Project/install/setup.sh'
+[4.896s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vathanak/SP-Team5-Project/install/local_setup.bash'
+[4.897s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vathanak/SP-Team5-Project/install/setup.bash'
+[4.898s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/vathanak/SP-Team5-Project/install/local_setup.zsh'
+[4.899s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/vathanak/SP-Team5-Project/install/setup.zsh'

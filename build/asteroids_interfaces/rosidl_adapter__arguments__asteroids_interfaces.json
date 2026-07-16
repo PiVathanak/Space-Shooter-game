@@ -1,0 +1,7 @@
+{
+  "package_name": "asteroids_interfaces",
+  "non_idl_tuples": [
+    "/home/vathanak/SP-Team5-Project/src/asteroids_interfaces:msg/ShipCommand.msg",
+    "/home/vathanak/SP-Team5-Project/src/asteroids_interfaces:msg/GameState.msg"
+  ]
+}

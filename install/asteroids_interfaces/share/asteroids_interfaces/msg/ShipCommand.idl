@@ -1,0 +1,20 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from asteroids_interfaces/msg/ShipCommand.msg
+// generated code does not contain a copyright notice
+
+
+module asteroids_interfaces {
+  module msg {
+    struct ShipCommand {
+      float thrust;
+
+      float rotation;
+
+      boolean fire_main;
+
+      boolean fire_secondary;
+
+      boolean shield_activate;
+    };
+  };
+};
